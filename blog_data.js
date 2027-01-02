@@ -1,5 +1,55 @@
 const blogPosts = [
     {
+    "id": "cognitive-engineering-our-approach",
+    "category": "Cognitive Engineering",
+    "date": "Dec 04, 2026",
+    "title": "Cognitive Engineering: Our Approach",
+    "summary": "Cognitive engineering designs a system from how experts actually think at work, not from what a committee says they need. How we work, how it compares with committee design, and what it has delivered.",
+    "content": `
+        <p><strong>By: Francois Aubin</strong></p>
+
+        <h3>What it is</h3>
+        <p>Cognitive engineering designs a system from how experts actually think at work, not from what a committee says they need. It applies cognitive ergonomics, the science of how people perceive, analyze, decide, act and get feedback, to the design of decision systems.</p>
+        <p>The chain is always the same: analyze how people make decisions, specify the information each decision needs, derive the architecture from that, then build the decision system. Cognitive Group has practiced it since 1995.</p>
+
+        <h3>How we work</h3>
+        <ol>
+            <li><strong>Observe, don't interview.</strong> We watch experts do real work and ask them to think aloud. Cognitive task analysis captures the mental operations, cross-checks and rules of thumb they would never write down.</li>
+            <li><strong>Specify the decision, not the screen.</strong> For each decision we define the goal, the information required and the errors to prevent.</li>
+            <li><strong>Simulate and prototype.</strong> Nobody approves a specification. Users work on a simulation and we measure it against the goal.</li>
+            <li><strong>Iterate in small steps.</strong> Each cycle fixes what the test exposed. Detail emerges by experiment, not by negotiation.</li>
+            <li><strong>Deliver at AI speed.</strong> AI now turns captured reasoning into working software in days, so we ship early and adjust in production.</li>
+        </ol>
+
+        <h3>Compared with committee design</h3>
+        <div style="overflow-x: auto;">
+        <table>
+            <thead><tr><th></th><th>Committee design</th><th>Cognitive engineering</th></tr></thead>
+            <tbody>
+                <tr><td><strong>Source of requirements</strong></td><td>What people say in meetings</td><td>What experts do, observed and thought aloud</td></tr>
+                <tr><td><strong>Who speaks</strong></td><td>Representatives and managers</td><td>The people who make the decision every day</td></tr>
+                <tr><td><strong>What gets captured</strong></td><td>Features, fields and opinions</td><td>Goals, reasoning, cross-checks and errors</td></tr>
+                <tr><td><strong>Main artifact</strong></td><td>A requirements table on paper</td><td>A working simulation or prototype</td></tr>
+                <tr><td><strong>Validation</strong></td><td>Sign-off on a document</td><td>A test against the goal, with real users</td></tr>
+                <tr><td><strong>Handling of detail</strong></td><td>Fixed up front, changed by change request</td><td>Discovered by trial and adjusted each cycle</td></tr>
+                <tr><td><strong>When errors surface</strong></td><td>After build, at user acceptance</td><td>In the first prototype</td></tr>
+                <tr><td><strong>Time to first working result</strong></td><td>Months</td><td>Days to weeks</td></tr>
+                <tr><td><strong>Typical outcome</strong></td><td>Every request is kept, so the system grows</td><td>Only what the decision needs is built</td></tr>
+            </tbody>
+        </table>
+        </div>
+        <p>Committees still have a role: governance and final approval. They approve a tested result instead of a paper promise.</p>
+
+        <h3>What it has delivered</h3>
+        <ul>
+            <li><strong>Pratt &amp; Whitney:</strong> planners had spent over a year writing requirements for an AI project. The redesign took forecasting from 100 pages of reports to 2 screens.</li>
+            <li><strong>RBC loan origination:</strong> observing 20 staff uncovered 88 error types costing $30 million a year, which put the system upgrade at the centre of the bank's time-saving program.</li>
+            <li><strong>RBC mortgage adjudication:</strong> task analysis of 30 adjudicators cut the interface from 50 pages to 2 and saved 10% of adjudication time.</li>
+            <li><strong>Credit Kash:</strong> expert reasoning for informal credit scoring was captured and configured in BusinessBANKER in under two months.</li>
+        </ul>
+    `
+    },
+    {
     "id": "decision-making-construct-human-judgment",
     "category": "Decision Science",
     "date": "Mar 15, 2026",
